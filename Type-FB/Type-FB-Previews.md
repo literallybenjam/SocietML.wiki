@@ -7,6 +7,7 @@ Working Draft
 ##  Link previews:  ##
 
 A link preview is defined by setting the `data-societml-title` and/or `data-societml-img` attributes on an `<a>` child (the *preview element*) of a Type-FB root.
+
 If `data-societml-img` is set, its value should be the URI for a link preview image.
 If `data-societml-title` is set, its value should be the title of the linked page, and the text content of the preview element should provide a description.
 Additionally, the `data-societml-author` attribute, if set, can provide an author for the linked page.
