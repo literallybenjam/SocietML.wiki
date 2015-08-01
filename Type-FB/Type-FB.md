@@ -1,5 +1,5 @@
 #  Type-FB Markup  #
-SocietML Specification 1.0
+SocietML Specification 1.0  
 Working Draft
 
 ---
